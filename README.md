@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-CORU930724HJCRML06
+CORU930724HJCRML06
